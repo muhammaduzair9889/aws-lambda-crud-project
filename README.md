@@ -1,4 +1,4 @@
-# AWS Lambda CRUD Project
+# AWS Serverless CRUD Project
 
 This project demonstrates a simple **CRUD system** using **AWS Lambda**, **DynamoDB**, and **CloudWatch** for logging.
 
